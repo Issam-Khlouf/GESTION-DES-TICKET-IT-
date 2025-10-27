@@ -1,0 +1,34 @@
+.comments-section {
+  margin-top: 20px;
+}
+
+.comments-section h3 {
+  margin-bottom: 16px;
+}
+
+.comment-input {
+  margin-top: 20px;
+}
+
+.comment-input .ant-btn {
+  margin-top: 10px;
+}
+
+.ant-timeline-item {
+  padding-bottom: 20px;
+}
+
+.ant-timeline-item-content strong {
+  color: #1890ff;
+}
+
+.ant-timeline-item-content small {
+  color: #8c8c8c;
+  margin-left: 8px;
+}
+
+.ant-timeline-item-content p {
+  margin-top: 8px;
+  margin-bottom: 0;
+  white-space: pre-wrap;
+} 

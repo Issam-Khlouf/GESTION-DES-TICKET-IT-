@@ -1,0 +1,173 @@
+body {
+  background: #f0f2f5;
+}
+
+.admin-dashboard {
+  padding: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  color: #1890ff;
+}
+
+.dashboard-filters {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.stats-cards {
+  margin-bottom: 24px;
+}
+
+.stats-cards .ant-card {
+  height: 100%;
+  transition: all 0.3s;
+}
+
+.stats-cards .ant-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.charts-section {
+  margin-bottom: 24px;
+}
+
+.charts-section .ant-card {
+  height: 100%;
+}
+
+.technician-stats-table {
+  margin-bottom: 24px;
+}
+
+.technician-stats-table .ant-progress {
+  margin-right: 8px;
+  width: 120px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .admin-dashboard {
+    padding: 16px;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .dashboard-filters {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .dashboard-filters .ant-select,
+  .dashboard-filters .ant-picker {
+    width: 100% !important;
+  }
+}
+
+/* Style moderne pour le dashboard admin simple */
+.admin-dashboard-simple {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 32px 24px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
+.admin-dashboard-simple h1 {
+  text-align: center;
+  margin-bottom: 32px;
+  color: #1890ff;
+  font-size: 2rem;
+}
+.admin-dashboard-simple ul {
+  list-style: none;
+  padding: 0;
+}
+.admin-dashboard-simple li {
+  background: #f5f7fa;
+  margin-bottom: 16px;
+  padding: 18px 24px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+}
+.admin-dashboard-simple li b {
+  color: #333;
+}
+.admin-dashboard-simple li:nth-child(even) {
+  background: #e6f7ff;
+}
+
+.admin-dashboard-pro {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 32px 24px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.10);
+}
+.admin-dashboard-pro h1 {
+  text-align: left;
+  margin-bottom: 36px;
+  color: #003366;
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.admin-dashboard-pro ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+@media (max-width: 700px) {
+  .admin-dashboard-pro ul {
+    grid-template-columns: 1fr;
+  }
+}
+.admin-dashboard-pro li {
+  background: #f9fafc;
+  border: 1px solid #e6eaf0;
+  border-radius: 10px;
+  padding: 22px 28px;
+  font-size: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+}
+.admin-dashboard-pro li:hover {
+  box-shadow: 0 4px 16px rgba(0, 51, 102, 0.08);
+  border-color: #1890ff;
+}
+.admin-dashboard-pro li b {
+  color: #003366;
+  font-size: 1.08em;
+  margin-bottom: 6px;
+}
+.admin-dashboard-pro li .value {
+  color: #222;
+  font-weight: bold;
+  font-size: 1.35em;
+  margin-top: 2px;
+} 

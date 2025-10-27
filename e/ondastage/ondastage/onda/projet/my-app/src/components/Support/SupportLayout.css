@@ -1,0 +1,54 @@
+.support-layout {
+  min-height: 100vh;
+}
+
+.support-header {
+  background: #fff;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+}
+
+.support-header h1 {
+  margin: 0;
+  color: #1890ff;
+  font-size: 20px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.support-content {
+  padding: 24px;
+  margin-top: 64px;
+  background: #f0f2f5;
+}
+
+/* Style pour le bouton de déconnexion */
+.header-right .ant-btn {
+  margin-left: 16px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .support-header {
+    padding: 12px 16px;
+  }
+
+  .support-header h1 {
+    font-size: 18px;
+  }
+
+  .support-content {
+    padding: 16px;
+    margin-top: 56px;
+  }
+} 

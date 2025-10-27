@@ -1,0 +1,48 @@
+.admin-layout {
+  min-height: 100vh;
+  background: #f0f2f5;
+}
+
+.admin-main-layout {
+  margin-left: 250px;
+  min-height: 100vh;
+  transition: margin-left 0.3s ease;
+}
+
+.admin-content {
+  padding: 24px;
+  min-height: calc(100vh - 64px);
+}
+
+.content-container {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  min-height: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Styles pour les tableaux et autres contenus */
+.ant-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ant-table {
+  min-width: 800px;
+}
+
+/* Responsive design */
+@media screen and (max-width: 768px) {
+  .admin-main-layout {
+    margin-left: 0;
+  }
+
+  .admin-content {
+    padding: 16px;
+  }
+
+  .content-container {
+    padding: 16px;
+  }
+} 

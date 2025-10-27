@@ -1,0 +1,109 @@
+.notification-badge {
+  cursor: pointer;
+  padding: 4px;
+}
+
+.notification-icon {
+  font-size: 20px;
+  color: #1890ff;
+}
+
+.notification-list {
+  width: 350px;
+  max-width: 90vw;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
+
+.notification-item {
+  padding: 12px 24px;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+.notification-item:hover {
+  background-color: #f5f5f5;
+}
+
+.notification-item.unread {
+  background-color: #e6f7ff;
+}
+
+.notification-item.unread:hover {
+  background-color: #bae7ff;
+}
+
+.notification-time {
+  color: #8c8c8c;
+  font-size: 12px;
+  display: block;
+  margin-top: 4px;
+}
+
+.notification-footer {
+  text-align: center;
+  padding: 8px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.notification-footer a {
+  color: #1890ff;
+  cursor: pointer;
+}
+
+.notification-footer a:hover {
+  color: #40a9ff;
+}
+
+/* Style pour le message vide */
+.ant-list-empty-text {
+  padding: 24px;
+  color: #8c8c8c;
+}
+
+/* Animation pour les nouvelles notifications */
+@keyframes highlight {
+  0% {
+    background-color: #e6f7ff;
+  }
+  50% {
+    background-color: #bae7ff;
+  }
+  100% {
+    background-color: #e6f7ff;
+  }
+}
+
+.notification-item.new {
+  animation: highlight 1s ease-in-out;
+}
+
+/* Style pour le badge */
+.ant-badge-count {
+  background: #ff4d4f;
+  box-shadow: 0 0 0 1px #fff;
+}
+
+.notification-message-text {
+  color: #333;
+  font-size: 15px;
+  word-break: break-word;
+}
+
+.notification-item p {
+  margin: 0;
+  color: #333;
+  font-size: 15px;
+}
+
+.ant-message-notice-content {
+  background: #fff;
+  color: #333;
+  border-radius: 8px;
+  font-size: 16px;
+  min-width: 220px;
+  max-width: 90vw;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  z-index: 2000;
+} 

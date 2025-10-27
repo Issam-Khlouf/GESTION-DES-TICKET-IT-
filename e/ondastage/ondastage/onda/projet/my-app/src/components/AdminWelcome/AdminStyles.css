@@ -1,0 +1,50 @@
+/* Dashboard */
+.admin-dashboard {
+    padding: 20px;
+  }
+  
+  .stats-row {
+    margin-bottom: 20px;
+  }
+  
+  .stats-row .ant-card {
+    text-align: center;
+  }
+  
+  .charts-row {
+    margin-bottom: 20px;
+  }
+  
+  .charts-row .ant-card {
+    height: 100%;
+  }
+  
+  .recent-tickets {
+    margin-top: 20px;
+  }
+  
+  /* Support Management */
+  .support-management {
+    padding: 20px;
+  }
+  
+  .support-management .filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .support-management .ant-timeline {
+    margin-top: 15px;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .stats-row .ant-col {
+      margin-bottom: 15px;
+    }
+    
+    .support-management .filters {
+      flex-direction: column;
+    }
+  }

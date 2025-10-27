@@ -1,0 +1,69 @@
+.collaborator-layout {
+  min-height: 100vh;
+  background: #f0f2f5;
+}
+
+.collaborator-header {
+  background: white;
+  padding: 16px 24px;
+  box-shadow: 0 1px 4px rgba(0, 21, 41, 0.08);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.collaborator-header .ant-space {
+  display: flex;
+  align-items: center;
+}
+
+.collaborator-content {
+  padding: 24px;
+  min-height: calc(100vh - 64px);
+}
+
+.collaborator-content.no-header {
+  min-height: 100vh;
+  padding: 0;
+}
+
+/* Styles pour la page de création de ticket */
+.create-ticket-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.create-ticket-container h2 {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+/* Responsive design */
+@media screen and (max-width: 768px) {
+  .collaborator-header {
+    padding: 12px 16px;
+  }
+
+  .collaborator-header .ant-btn {
+    padding: 4px 8px;
+  }
+
+  .collaborator-header .ant-btn .anticon + span {
+    margin-left: 4px;
+  }
+
+  .collaborator-content {
+    padding: 16px;
+  }
+  
+  .create-ticket-container {
+    padding: 24px 16px;
+  }
+} 

@@ -1,0 +1,51 @@
+/* Reset du layout */
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Layout principal */
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f0f2f5;
+}
+
+/* Zone de contenu principal sans sidebar */
+.main-content-no-sidebar {
+  flex: 1;
+  padding: 24px;
+  width: 100%;
+}
+
+/* Wrapper du contenu */
+.content-wrapper {
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  min-height: calc(100vh - 48px);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Tables et contenus larges */
+.ant-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ant-table {
+  min-width: 800px; /* Largeur minimum pour les tables */
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .main-content-no-sidebar {
+    padding: 16px;
+  }
+
+  .content-wrapper {
+    padding: 16px;
+  }
+} 
